@@ -1,5 +1,6 @@
 Welcome to the blender wiki!
  Git Usage
+https://wiki.blender.org/index.php/Dev:Doc/Tools/Git
 
 Blender source code, addons and translations are hosted in Git repositories.
 
